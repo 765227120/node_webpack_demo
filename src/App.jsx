@@ -10,6 +10,7 @@ export default function App() {
   const [editId, setEditId] = useState(null);
   const [editName, setEditName] = useState('');
 
+  //test1
   const loadList = () => {
     fetch(apiBase)
       .then(res => res.json())
