@@ -15,6 +15,7 @@
     "@babel/preset-env": "^7.28.0",
     "@babel/preset-react": "^7.27.1",
     "babel-loader": "^10.0.0",
+    "click-to-react-component": "^1.1.2",
     "css-loader": "^7.1.2",
     "less": "^4.4.0",
     "less-loader": "^12.3.0",
@@ -26,8 +27,8 @@
     "webpack-dev-server": "^4.15.2"
   },
   "dependencies": {
+    "antd": "^5.27.0",
     "express": "^5.1.0",
-    "sqlite3": "^5.1.7",
-    "antd": "^5.27.0"
+    "sqlite3": "^5.1.7"
   }
 }
